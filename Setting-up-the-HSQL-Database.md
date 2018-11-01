@@ -21,7 +21,7 @@ Database Userid: SA
 Database Password: (blank)
 ````
 6. Run the user creation commands:
-````
+```sql
 DROP TABLE IF EXISTS USERS;
 DROP TABLE IF EXISTS USERATTRS;
 
@@ -50,4 +50,4 @@ VALUES ('mmoayyed', 'lastname', 'Moayyed');
 
 INSERT INTO USERATTRS (uid, attrname, attrvalue)
 VALUES ('mmoayyed', 'phone', '+13476452319');
-````
+```
